@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["stdlib/testing"]
+python_files = ["*.py"]
+addopts = "-v --tb=short"
